@@ -25,8 +25,8 @@ class Settings(BaseModel):
         parser = argparse.ArgumentParser(
             prog="python -m src",
             description=(
-                "Translate natural-language prompts into function calls.",
-            )
+                "Translate natural-language prompts into function calls."
+            ),
         )
         parser.add_argument(
             "--functions_definition",

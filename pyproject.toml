@@ -26,7 +26,3 @@ testpaths = ["tests"]
 
 [tool.mypy]
 exclude = ["^\\.venv/", "^llm_sdk/"]
-
-[[tool.mypy.overrides]]
-module = ["llm_sdk", "llm_sdk.*"]
-ignore_errors = true
